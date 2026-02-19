@@ -17,7 +17,7 @@
 
 [Step by step](https://docs.godotengine.org/en/4.4/getting_started/step_by_step/index.html) 
 
-[Your first 3D game](https://docs.godotengine.org/en/4.4/getting_started/first_3d_game/index.html) 
+[Your First 3D Game](https://docs.godotengine.org/en/4.4/getting_started/first_3d_game/index.html) 
 
 
 # References
